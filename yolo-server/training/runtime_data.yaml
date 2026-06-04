@@ -1,0 +1,11 @@
+path: C:\laragon\www\monitoring-apd-navfix\yolo-server\dataset
+train: images/train
+val: images/val
+nc: 6
+names:
+- orang
+- helm
+- rompi
+- sepatu
+- earmuff
+- masker

@@ -1,0 +1,11 @@
+ultralytics
+torch
+torchvision
+opencv-python
+pillow
+matplotlib
+pandas
+tqdm
+psutil
+pyyaml
+numpy

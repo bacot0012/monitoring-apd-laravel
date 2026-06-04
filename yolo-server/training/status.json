@@ -1,0 +1,25 @@
+{
+  "state": "completed",
+  "message": "Training selesai.",
+  "started_at": "2026-04-20T18:49:45.439454",
+  "finished_at": "2026-04-20T19:39:50.148120",
+  "total_epochs": 50,
+  "current_epoch": 50,
+  "progress": 100,
+  "output_dir": "C:\\laragon\\www\\monitoring-apd-navfix\\yolo-server\\training\\runs\\apd-train-20260420-184945",
+  "best_model": "C:\\laragon\\www\\monitoring-apd-navfix\\yolo-server\\training\\runs\\apd-train-20260420-184945\\weights\\best.pt",
+  "dataset": {
+    "train_images": 50,
+    "val_images": 10,
+    "train_labels": 40,
+    "val_labels": 10,
+    "validation_source": "images/val"
+  },
+  "config": {
+    "epochs": 50,
+    "batch_size": 8,
+    "learning_rate": 0.001,
+    "model_size": "nano",
+    "model_file": "yolov8n.pt"
+  }
+}
